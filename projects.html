@@ -82,7 +82,7 @@
                 <h1 id="projects-page-title">I miei progetti</h1>
 
                 <p class="page-hero__description">
-                    Tre progetti che raccontano il mio percorso tra ottimizzazione dei processi, analisi dati e data visualization.
+                    Alcuni dei progetti che raccontano il mio percorso tra ottimizzazione dei processi, analisi dati, data visualization, metodi di machine learning e creazione di Agenti AI
                 </p>
             </div>
 
@@ -103,6 +103,96 @@
         <section class="projects section" aria-label="Elenco dei progetti">
             <div class="container">
                 <div class="projects__grid projects__grid--page">
+                    <article
+                        class="project-card"
+                        id="machine-learning-advanced"
+                        aria-labelledby="machine learning advanced"
+                    >
+                                <figure class="project-card__media">
+                                <img
+                                    class=""project-card__image"
+                                    src="assets\images\projects\machine-learning-advanced.png"
+                                    alt="Grafico che confronta i valori reali e quelli predetti dal modello"
+                                    width="1249"
+                                    height="999"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+                                </figure>
+                        <div class="project-card__content">
+                            <h2 id="machine-learning-advanced">
+                                Prevedere l’evoluzione del diabete nei pazienti
+                            </h2>
+
+                            <p>
+                                Progetto del modulo del Master "Machine Learning Advanced", il cui obiettivo è addestrare un modello di apprendimento a scelta e valutare le sue prestazioni.
+                            </p>
+
+                            <h3>Obiettivo</h3>
+                            <p>
+                            Utilizzando il database Diabetes di scikit-learn, l'obiettivo è quello di  predire il livello di progressione della malattia a un anno di distanza, utilizzando 10 variabili misurate sui pazienti.
+                            </p>
+
+                            <h3>Attività svolte</h3>
+
+                            <ul class="project-card__list">
+                                <li>
+                                    Verifica della qualità dei dati, con controlli su valori mancanti e duplicati, e suddivisione del dataset in 353 osservazioni di training e 89 di test.
+                                </li>
+                                <li>
+                                    Analisi esplorativa sul training set per capire come si distribuiscono le variabili e quali sono più correlate alla progressione del diabete a un anno.
+                                </li>
+                                <li>
+                                    Scelta del modello, che per questo progetto è la SVR (Support Vector Regression), per confrontare configurazioni lineari e non lineari, attraverso i kernel lineare e RBF.
+                                    Gli iperparametri sono selezionati tramite GridSearchCV con cinque fold interni, utilizzando il MAE come criterio principale.
+                                </li>
+                                <li>
+                                    Valutazione sul test set con MAE, RMSE e R². Il modello ha ridotto l’errore assoluto medio del 20,9%, da 59,04 a 46,70, rispetto a una previsione costante basata sulla mediana del training set.
+
+                                </li>
+                                <li>
+                                    Analisi degli errori di previsione: il modello ha mostrato una tendenza a sovrastimare i valori più bassi e a sottostimare quelli più alti
+                                </li>
+                            </ul>
+
+                            <h3>Risultati principali</h3>
+
+                            <li>
+                                <strong>Errore del 20,9% più basso rispetto alla baseline.</strong>
+                            Sul test set, l’errore assoluto medio (MAE) è sceso da 59,04 a 46,70 rispetto a una previsione costante basata sulla mediana del training set.
+                            </li>
+                            <li>
+                                <strong>Miglioramento contenuto con la griglia ampliata.</strong>
+                            Nella validazione incrociata esterna, il MAE medio è passato da 45,44 a 44,21. L’ulteriore ampliamento della griglia ha dato lo stesso risultato.
+                            </li>
+                            <li>
+                                <strong>Maggiore difficoltà nel prevedere i valori estremi.</strong>
+                            Sul test set, il modello ha ottenuto un R² di 0,324 e ha mostrato una tendenza a sovrastimare i valori più bassi e a sottostimare quelli più alti.
+                            </li>
+
+                            <p class="project-card__technologies">
+                                <strong>Strumenti e competenze:</strong>
+                                Machine Learning
+                            </p>
+
+                        <a
+                                class="text-link"
+                                href="assets/documents/projects/progetto-machine_learning_advanced.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Visualizza il progetto Machine Learning Advanced in una nuova scheda"
+                            >
+                            Visualizza il progetto completo
+                        </a>
+
+
+                        </div>
+                
+                
+                    </article>    
+                    
+                    
+                    
                     <article
                         class="project-card"
                         id="menu-sostenibile"
