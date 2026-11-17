@@ -103,6 +103,97 @@
         <section class="projects section" aria-label="Elenco dei progetti">
             <div class="container">
                 <div class="projects__grid projects__grid--page">
+                                     
+<!-- Agente AI su n8n-->                        
+                <article
+                        class="project-card"
+                        id="agente_ai_n8n"
+                        aria-labelledby="agente ai n8n"
+                    >
+                                <figure class="project-card__media">
+                                <img
+                                    class=""project-card__image"
+                                    src="assets\images\projects\agente-ai_n8n.png"
+                                    alt="Workflow dell'agente AI"
+                                    width="1249"
+                                    height="999"
+                                    loading="lazy"
+                                    decoding="async"
+                                >
+                                </figure>
+                        <div class="project-card__content">
+                            <h2 id="agente_ai_n8n">
+                            Sviluppare un Agente AI per email e calendario
+                            </h2>
+
+                            <p>
+                        Il progetto del modulo "Agenti AI" del master ha come obiettivo quello di creare il proprio assistente personale.
+                            </p>
+
+                            <h3>Obiettivo</h3>
+                            <p>
+                        Utilizzando la piattaforma no-code n8n, l'obiettivo è creare il mio assistente AI personale, capace di gestire la mia mail e il mio calendario basandosi su messaggi inviati tramite Telegram.
+                            </p>
+
+                            <h3>Attività svolte</h3>
+
+                            <ul class="project-card__list">
+                                <li>
+                                Avvio del workflow su n8n, impostando un trigger iniziale temporaneo (utile per testare il progetto) e il nodo AI Agent.
+                                </li>
+                                <li>
+                                Connessione del modello linguistico(LLM): aggiungo il nodo <strong>Chat Model</strong> all'agente AI, nel mio caso utilizzo OpenAI come fornitore del LLM e scelgo gpt-4o-mini come modello
+                                </li>
+                                <li>
+                                Aggiunta della memoria contestuale: aggiungo la <strong>Window Buffer Memory</strong> al nodo AI agent, in modo da definire quanti dei messaggi precedenti deve ricordare.
+                                </li>
+                                <li>
+                                Aggiunta del database dei contatti: aggiungo il nodo <strong>Airtable Tool</strong> per gestire la rubrica
+
+                                </li>
+                                <li>
+                                Aggiunta dei tool operativi: aggiungo il tool <strong>Gmail</strong> per gestire l'invio delle mail ed il tool <strong>Google Calendar</strong> per la creazione degli eventi a calendario.
+                                </li>
+                                <li>
+                                Istruzioni di sistema: elaboro il <strong>System Message</strong> nel nodo AI Agent, dandogli istruzione di consultare sempre prima la rubrica dei contatti ogni volta che deve eseguire azioni con i tool "calendario" o "invio mail"
+                                Fornisco inoltre all'agente anche le istruzioni temporali, aggiungendo data e ora corrente per far si che l'AI abbia la data e l'ora esatta.
+                                </li>
+                                <li>
+                                Connetto l'agente al Telegram trigger: il trigger iniziale, utilizzato per fare dei test, lo sostituisco con il nodo di Telegram, creando e connettendo il Bot che utilizzerò per inviare richieste.
+                                </li>
+                                <li> 
+                                Dato che le richieste da inviare all'agente saranno sia testuali che vocali, aggiungo il nodo Switch tra il trigger e l'AI Agent che intercetta la tipologia di messaggio ricevuto e, nel caso di messaggio vocale, lo passa ad un trigger di Telegram apposito per scaricarlo e ad un nodo OpenAI per la sua trascrizione.
+                                </li>
+                                <li>
+                                Aggiungo il nodo finale di risposta che permette all'agente di rispondere alla mia richiesta nella chat su Telegram
+                                </li>
+                            </ul>
+
+                            
+
+                            <p class="project-card__technologies">
+                                <strong>Strumenti e competenze:</strong>
+                                n8n, OpenAI, Airtable, Telegram, Google
+                            </p>
+
+                        <a
+                                class="text-link"
+                                href="assets/documents/projects/progetto_agente_ai_n8n.pdf"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Visualizza l'assistente AI in una nuova scheda"
+                            >
+                            Visualizza il progetto completo
+                        </a>
+
+
+                        </div>
+                
+                
+                    </article>     
+                    
+  
+<!-- Machine learning advanced-->                   
                     <article
                         class="project-card"
                         id="machine-learning-advanced"
@@ -125,7 +216,7 @@
                             </h2>
 
                             <p>
-                                Progetto del modulo del Master "Machine Learning Advanced", il cui obiettivo è addestrare un modello di apprendimento a scelta e valutare le sue prestazioni.
+                            Progetto del modulo del Master "Machine Learning Advanced", il cui obiettivo è addestrare un modello di apprendimento a scelta e valutare le sue prestazioni.
                             </p>
 
                             <h3>Obiettivo</h3>
