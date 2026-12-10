@@ -1588,3 +1588,14 @@ section[id] {
 .contact-form__status--error {
     color: #b42318;
 }
+
+/* Adatta il contenitore alle proporzioni del workflow n8n */
+#agente_ai_n8n .project-card__media {
+    aspect-ratio: auto;
+}
+
+#agente_ai_n8n .project-card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
